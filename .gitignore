@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# 临时文件 / 本地生成物
+*.tmp
+*.tmp.*
+*.log
+.DS_Store
+Thumbs.db
